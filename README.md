@@ -63,6 +63,10 @@ Voor elke pull request wordt automatisch een preview environment aangemaakt via 
 - **Isolatie**: Elke PR heeft zijn eigen omgeving, zonder impact op productie
 - **Automatisch**: Geen handmatige stappen nodig voor deployment of cleanup
 
+## Dependabot
+
+De workflow schakelt auto-merge met squash in voor pull requests van Dependabot. Schakel hiervoor **Allow auto-merge** in onder de repository-instellingen. De bestaande branchregels blijven gelden, inclusief de vereiste goedkeuring.
+
 ## Gebaseerd op
 
 - [ThoughtWorks Tech Radar](https://www.thoughtworks.com/radar)
